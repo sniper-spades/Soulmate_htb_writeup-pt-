@@ -9,8 +9,6 @@
 
 ---
 
-# Deliverable3: Writeup
-
 # Write up
 
 starting with connection with VPN network by given OpenVPN credential file and gain access to it locally , then start reconnaissance with given IP by Nmap scan. the Nmap scan shows there are  2 ports open **{SSH via 22 , HTTP via 80}** and URL for **HTTP** server **{ http://soulmate.htb/}** and basic details as the used IP OS Ubuntu .
