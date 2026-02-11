@@ -1,4 +1,4 @@
-# Soulmate_htb_writeup+ptnote
+# Soulmate_htb_writeup+pt_note
 
 # My Profile:
 ## https://app.hackthebox.com/public/users/2064724
