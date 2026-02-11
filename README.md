@@ -1,16 +1,10 @@
 # Soulmate_htb_writeup+ptnote
 
----
-
-# Deliverable1:
 # My Profile:
 ## https://app.hackthebox.com/public/users/2064724
 # The Active Machine:
 ## https://app.hackthebox.com/machines/Soulmate
 
----
-
-# Deliverable2:
 ![Screenshot 2026-02-05 140218.png](image/solved.png)
 
 ---
